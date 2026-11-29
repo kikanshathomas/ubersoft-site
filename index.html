@@ -134,7 +134,8 @@
   .apps-note{text-align:center; color:var(--dim); font-size:13px; letter-spacing:.06em; text-transform:uppercase; margin-top:26px}
   /* Tiny Series: one card holding several games. Each row repeats the card's own layout
      (icon, name, one line, button), so the icon, text and button rules above apply to it
-     unchanged; only the stacking and the dividers are new. */
+     unchanged; only the stacking and the dividers are new.
+     The punchi family card (website + two apps) uses the same classes. */
   .app-card.series-card{display:block}
   .series-card > h3{text-align:center}
   .series-game{display:flex; gap:28px; align-items:center; margin-top:24px; padding-top:24px; border-top:1px solid var(--line)}
@@ -316,22 +317,47 @@
       </div>
     </div>
 
-    <!-- ═══════════ PRODUCT: punchi.tv (a WEBSITE, not a Play app) ═══════════ -->
-    <div class="app-card reveal">
-      <img src="assets/img/punchi-app-icon.png" alt="punchi.tv logo" width="104" height="104">
-      <div>
-        <h3>punchi.tv</h3>
-        <!-- "no account needed" was WRONG and lived here until 2026-08-17: every
-             route on punchi.tv, the home page included, 307s to /login. Watching
-             costs nothing, but it does cost a signup — say so, because a promise
-             this page makes and the site immediately breaks is worse than the
-             smaller claim. Recheck if punchi ever opens up to logged-out viewers. -->
-        <p>A live streaming site with channels running around the clock. Watching is free — make an account, pick a channel and press play. Creators keep their own Stripe payouts on channel subscriptions.</p>
-        <div class="app-links">
-          <!-- No Play badge, and none is coming: this is a website, not an app.
-               Same btn-dark as every other card — punchi being the odd one out
-               structurally is not a reason to make its card look louder. -->
-          <a class="btn btn-dark" href="https://punchi.tv" target="_blank" rel="noopener">punchi.tv</a>
+    <!-- ═══════════ PRODUCT FAMILY: punchi (punchi.tv website + two Android apps) ═══════════ -->
+    <!-- Both Play listings were confirmed PUBLIC, with an install button, on 2026-11-29.
+         Each app line is quoted or trimmed from that app's own store/listing.md; keep them
+         in step. No App Store badge until the iOS apps are actually public. -->
+    <div class="app-card series-card reveal">
+      <h3>punchi</h3>
+      <div class="series-game">
+        <img src="assets/img/punchi-tv-icon.webp" alt="punchi.tv logo" width="104" height="104" loading="lazy">
+        <div>
+          <h4>punchi.tv</h4>
+          <!-- "no account needed" was WRONG and lived here until 2026-08-17: every
+               route on punchi.tv, the home page included, 307s to /login. Watching
+               costs nothing, but it does cost a signup — say so, because a promise
+               this page makes and the site immediately breaks is worse than the
+               smaller claim. Recheck if punchi ever opens up to logged-out viewers. -->
+          <p>A live streaming site with channels running around the clock. Watching is free — make an account, pick a channel and press play. Creators keep their own Stripe payouts on channel subscriptions.</p>
+          <div class="app-links">
+            <!-- No Play badge on this row, and none is coming: this is a website, not an
+                 app (the apps have their own rows below). Same btn-dark as every other card. -->
+            <a class="btn btn-dark" href="https://punchi.tv" target="_blank" rel="noopener">punchi.tv</a>
+          </div>
+        </div>
+      </div>
+      <div class="series-game">
+        <img src="assets/img/punchi-viewer-app-icon.webp" alt="punchi app icon" width="104" height="104" loading="lazy">
+        <div>
+          <h4>punchi app</h4>
+          <p>Live channels with chat under every stream, and games built into the chat.</p>
+          <div class="app-links">
+            <a class="gp-badge" href="https://play.google.com/store/apps/details?id=tv.punchi.app" target="_blank" rel="noopener"><img src="assets/img/google-play-badge.png" alt="Get it on Google Play" height="54"></a>
+          </div>
+        </div>
+      </div>
+      <div class="series-game">
+        <img src="assets/img/punchi-live-app-icon.webp" alt="punchi LIVE app icon" width="104" height="104" loading="lazy">
+        <div>
+          <h4>punchi LIVE</h4>
+          <p>Go live from your phone — camera or screen, with chat. You need a punchi channel: sign up and start one at punchi.tv first.</p>
+          <div class="app-links">
+            <a class="gp-badge" href="https://play.google.com/store/apps/details?id=tv.punchilive.app" target="_blank" rel="noopener"><img src="assets/img/google-play-badge.png" alt="Get it on Google Play" height="54"></a>
+          </div>
         </div>
       </div>
     </div>
