@@ -2,7 +2,7 @@
 
 ## What this repo is
 Static company site for Ubersoft LLC at ubersoft.pro, served by GitHub Pages: mobile apps, web services and IT consulting.
-Links to the product sites: punchi.tv, theapplockr.com, zbilltracker.com, wavetoday.app, invasionofzombies.com.
+Links to the product sites: punchi.tv, theapplockr.com, zbilltracker.com, wavetoday.app, invasionofzombies.com, tinyterminal.app, tinystation.app, tinyport.app, tinydepot.app, tinyparcel.app.
 
 ## Ubersoft working rules (Thomas, CEO, 2026-10-29)
 - Every task is its own small branch and its own PR. No umbrella PRs; smaller tasks over large ones.

@@ -132,6 +132,13 @@
   .btn-dark{background:transparent; color:var(--ink); border-color:var(--charcoal)}
   .btn-dark:hover{background:var(--charcoal); color:#fff}
   .apps-note{text-align:center; color:var(--dim); font-size:13px; letter-spacing:.06em; text-transform:uppercase; margin-top:26px}
+  /* Tiny Series: one card holding several games. Each row repeats the card's own layout
+     (icon, name, one line, button), so the icon, text and button rules above apply to it
+     unchanged; only the stacking and the dividers are new. */
+  .app-card.series-card{display:block}
+  .series-card > h3{text-align:center}
+  .series-game{display:flex; gap:28px; align-items:center; margin-top:24px; padding-top:24px; border-top:1px solid var(--line)}
+  .app-card h4{font-size:16px; font-weight:600; letter-spacing:.06em; text-transform:uppercase}
 
   /* about */
   .about-split{display:grid; grid-template-columns:1.2fr .8fr; margin-top:44px; box-shadow:0 14px 40px -24px rgba(0,0,0,.3)}
@@ -178,7 +185,7 @@
     .about-text{border-right:1px solid var(--line)}
     .about-side{min-height:160px}
     .contact-side{min-height:120px; order:2}
-    .app-card{flex-direction:column; text-align:center}
+    .app-card,.series-game{flex-direction:column; text-align:center}
     .app-links{justify-content:center}
     nav{gap:18px}
   }
@@ -325,6 +332,64 @@
                Same btn-dark as every other card — punchi being the odd one out
                structurally is not a reason to make its card look louder. -->
           <a class="btn btn-dark" href="https://punchi.tv" target="_blank" rel="noopener">punchi.tv</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════ PRODUCT SERIES: Tiny Series (games) ═══════════ -->
+    <!-- None of these has a public Play listing yet, so every row says "Coming soon" and
+         has no Play badge. When a listing is confirmed PUBLIC, swap that row's marker for
+         the badge. Each line is the opening line of that game's own site; keep them in step. -->
+    <div class="app-card series-card reveal">
+      <h3>Tiny Series</h3>
+      <div class="series-game">
+        <img src="assets/img/tiny-terminal-app-icon.webp" alt="Tiny Terminal app icon" width="104" height="104" loading="lazy">
+        <div>
+          <h4>Tiny Terminal <span class="soon">Coming soon</span></h4>
+          <p>Build a small airport into a busy hub, one passenger at a time.</p>
+          <div class="app-links">
+            <a class="btn btn-dark" href="https://tinyterminal.app" target="_blank" rel="noopener">tinyterminal.app</a>
+          </div>
+        </div>
+      </div>
+      <div class="series-game">
+        <img src="assets/img/tiny-station-app-icon.webp" alt="Tiny Station app icon" width="104" height="104" loading="lazy">
+        <div>
+          <h4>Tiny Station <span class="soon">Coming soon</span></h4>
+          <p>Get every passenger onto the right train before it leaves the platform.</p>
+          <div class="app-links">
+            <a class="btn btn-dark" href="https://tinystation.app" target="_blank" rel="noopener">tinystation.app</a>
+          </div>
+        </div>
+      </div>
+      <div class="series-game">
+        <img src="assets/img/tiny-port-app-icon.webp" alt="Tiny Port app icon" width="104" height="104" loading="lazy">
+        <div>
+          <h4>Tiny Port <span class="soon">Coming soon</span></h4>
+          <p>Load cargo ships and board ferries at the same busy docks.</p>
+          <div class="app-links">
+            <a class="btn btn-dark" href="https://tinyport.app" target="_blank" rel="noopener">tinyport.app</a>
+          </div>
+        </div>
+      </div>
+      <div class="series-game">
+        <img src="assets/img/tiny-depot-app-icon.webp" alt="Tiny Depot app icon" width="104" height="104" loading="lazy">
+        <div>
+          <h4>Tiny Depot <span class="soon">Coming soon</span></h4>
+          <p>Keep every bay busy and every bus on its loop.</p>
+          <div class="app-links">
+            <a class="btn btn-dark" href="https://tinydepot.app" target="_blank" rel="noopener">tinydepot.app</a>
+          </div>
+        </div>
+      </div>
+      <div class="series-game">
+        <img src="assets/img/tiny-parcel-app-icon.webp" alt="Tiny Parcel app icon" width="104" height="104" loading="lazy">
+        <div>
+          <h4>Tiny Parcel <span class="soon">Coming soon</span></h4>
+          <p>Scan, sort and load every parcel on the right truck.</p>
+          <div class="app-links">
+            <a class="btn btn-dark" href="https://tinyparcel.app" target="_blank" rel="noopener">tinyparcel.app</a>
+          </div>
         </div>
       </div>
     </div>
