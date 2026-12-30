@@ -1,0 +1,37 @@
+# Ubersoft
+
+> Ubersoft LLC is an independent software studio. It builds its own products (Zombie Bill Tracker, Invasion Of Zombies, The App Lockr, Wave: Check-In, punchi.tv and the Tiny Series games) and offers mobile app development, web services and IT consulting to small businesses.
+
+- Services: Android apps built end to end and delivered to Google Play; modern websites and web apps, designed, built, deployed and kept running; straightforward technology strategy for small business (infrastructure, tooling, automation and support).
+- Contact for projects: info@ubersoft.pro
+- Product support: each product site gives its own contact.
+
+## Pages
+
+- [Home](https://ubersoft.pro/): Services, every product with its links, about the studio, and contact.
+
+## Products
+
+- [Zombie Bill Tracker](https://zbilltracker.com/): The bill tracker you'll actually open. Every bill becomes a survivor in your camp. Fully offline, no account, 8 languages. A one-time purchase.
+- [Invasion Of Zombies](https://invasionofzombies.com/): A chibi zombie crowd-runner. Fully offline, no account. Free.
+- [The App Lockr](https://theapplockr.com/): Locks any app behind your phone's own fingerprint or PIN. No account, no cloud, and no internet permission at all. A one-time purchase.
+- [Wave: Check-In](https://wavetoday.app/): A dignified daily check-in for older family members. Free app, with an optional family circle unlock.
+- [punchi.tv](https://punchi.tv/): A live streaming site with channels running around the clock. Watching is free: make an account, pick a channel and press play. Creators keep their own Stripe payouts on channel subscriptions.
+- [Tiny Terminal](https://tinyterminal.app/): Coming soon. Build a small airport into a busy hub, one passenger at a time.
+- [Tiny Station](https://tinystation.app/): Coming soon. Get every passenger onto the right train before it leaves the platform.
+- [Tiny Port](https://tinyport.app/): Coming soon. Load cargo ships and board ferries at the same busy docks.
+- [Tiny Depot](https://tinydepot.app/): Coming soon. Keep every bay busy and every bus on its loop.
+- [Tiny Parcel](https://tinyparcel.app/): Coming soon. Scan, sort and load every parcel on the right truck.
+
+## Get the apps
+
+- [Zombie Bill Tracker on Google Play](https://play.google.com/store/apps/details?id=com.zbilltracker.app)
+- [Invasion Of Zombies on Google Play](https://play.google.com/store/apps/details?id=com.invasionofzombies.app)
+- [The App Lockr on Google Play](https://play.google.com/store/apps/details?id=com.theapplockr.app)
+- [Wave: Check-In on Google Play](https://play.google.com/store/apps/details?id=com.wavetoday.app)
+- [punchi app on Google Play](https://play.google.com/store/apps/details?id=tv.punchi.app): Live channels with chat under every stream, and games built into the chat.
+- [punchi LIVE on Google Play](https://play.google.com/store/apps/details?id=tv.punchilive.app): Go live from your phone, camera or screen, with chat. You need a punchi channel: sign up and start one at punchi.tv first.
+
+## Policies
+
+- [Privacy policy](https://ubersoft.pro/privacy.html): A static informational site: no cookies, no accounts, no advertising. It counts visits with GoatCounter, which cannot identify you. Each product has its own privacy policy.
